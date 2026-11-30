@@ -50,7 +50,7 @@ export default function Contact() {
             {[
               { icon: Mail, l: "Email", v: COMPANY.email },
               { icon: Phone, l: "Phone", v: COMPANY.phone },
-              { icon: MapPin, l: "Office", v: COMPANY.address },
+              { icon: MapPin, l: "Office", v: `${COMPANY.address} ${COMPANY.postalCode}` },
               { icon: Clock, l: "Hours", v: COMPANY.hours },
             ].map((c) => (
               <div key={c.l} className="flex items-start gap-4 rounded-2xl border border-slate-200 bg-white p-5">
@@ -101,7 +101,8 @@ export default function Contact() {
                 <MapPin className="w-5 h-5 text-[#2563EB]" />
                 <p className="font-semibold text-slate-900">Visit us — {COMPANY.address}</p>
               </div>
-              <a data-testid="contact-map-directions" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(MAP_QUERY)}`} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-[#2563EB] hover:underline">Get directions →</a>
+              {/* The business's own Google Maps listing (CID), so the site and the listing point at each other. */}
+              <a data-testid="contact-map-directions" href={COMPANY.mapsUrl} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-[#2563EB] hover:underline">Open Xolnet on Google Maps →</a>
             </div>
             <iframe
               data-testid="contact-map-iframe"
@@ -111,6 +112,28 @@ export default function Contact() {
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
             />
+          </div>
+        </div>
+        <div data-testid="contact-about" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-10 grid md:grid-cols-2 gap-8">
+          <div>
+            <h2 className="font-display text-2xl font-extrabold text-slate-900">Visiting Xolnet in Sambalpur</h2>
+            <p className="text-slate-600 mt-3 leading-relaxed">
+              {COMPANY.legalName} (Xolnet) is at {COMPANY.address} {COMPANY.postalCode}, India. The office is open{" "}
+              {COMPANY.hours}. Call <a className="text-[#2563EB] hover:underline" href={`tel:+91${COMPANY.phone}`}>+91 {COMPANY.phone}</a>{" "}
+              or email <a className="text-[#2563EB] hover:underline" href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a> before
+              you visit and we will make sure the right person is available.
+            </p>
+          </div>
+          <div>
+            <h2 className="font-display text-2xl font-extrabold text-slate-900">Which enquiry should I choose?</h2>
+            <ul className="text-slate-600 mt-3 space-y-1.5 leading-relaxed list-disc pl-5">
+              <li><strong>Digital Marketing</strong> or <strong>Website Development</strong>: SEO, social media, ads, branding or a new website.</li>
+              <li><strong>IT Product Sales</strong>: laptops, desktops, accessories or a bulk quotation for your office.</li>
+              <li><strong>IT Training</strong> or <strong>Corporate Training</strong>: courses at XOLNET Academy for yourself or your team.</li>
+            </ul>
+            <p className="text-sm text-slate-500 mt-3">
+              Already worked with us? <a className="text-[#2563EB] hover:underline" href={COMPANY.reviewUrl} target="_blank" rel="noopener noreferrer">Review Xolnet on Google</a>.
+            </p>
           </div>
         </div>
       </section>

@@ -76,18 +76,37 @@ const PAGES = [
   },
   {
     path: "/about",
-    title: `About Us | ${BRAND}`,
-    description: "About XOLNET Technologies Private Limited (Xolnet), a Sambalpur, Odisha company for digital marketing, IT products and IT training.",
+    title: `About Xolnet | ${BRAND}`,
+    description: "Xolnet is XOLNET Technologies Private Limited, a Sambalpur, Odisha company for digital marketing, website development, IT products and IT training.",
     h1: `About ${BRAND}`,
     body: `<p>${BRAND} (Xolnet) unites a creative digital agency, an enterprise IT store and a hands-on technology academy into one dependable partner — creativity, hardware and talent under one roof.</p>
-<p>The company is registered in India (CIN U62090OD2026PTC056154) and is based in Sambalpur, Odisha.</p>`,
+<h2>Xolnet at a glance</h2>${list([
+      "Name: Xolnet — written XOLNET, spelled X-O-L-N-E-T",
+      `Legal name: ${BRAND}`,
+      "Company ID (CIN): U62090OD2026PTC056154",
+      "Incorporated: 10 November 2026, India",
+      "Based in: Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004, India",
+      "What we do: digital marketing, website development, IT products and IT training (XOLNET Academy)",
+      "Website: www.xolnet.in",
+    ])}
+<h2>Questions about the name</h2>
+<h3>What is Xolnet?</h3><p>Xolnet is the short name of ${BRAND}, a company in Sambalpur, Odisha. It runs a digital marketing agency, an IT products store and an IT training academy called XOLNET Academy.</p>
+<h3>Is Xolnet the same as XOLNET Technologies?</h3><p>Yes. Xolnet, XOLNET and XOLNET Technologies all refer to ${BRAND}. The official website is www.xolnet.in.</p>
+<h3>Where is Xolnet located?</h3><p>Our office is at Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004. We work with businesses and students in Sambalpur, Bhubaneswar and across Odisha.</p>
+<p>Find Xolnet on <a href="https://maps.google.com/?cid=12579662944565127365">Google Maps</a>.</p>`,
   },
   {
     path: "/contact",
-    title: `Contact Us | ${BRAND}`,
-    description: "Contact XOLNET Technologies Private Limited: info@xolnet.in, +91 9692791725, Pragati Vihar, Ainthapali, Sambalpur, Odisha.",
+    title: `Contact Xolnet, Sambalpur | ${BRAND}`,
+    description: "Contact Xolnet (XOLNET Technologies Private Limited): info@xolnet.in, +91 9692791725, Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004.",
     h1: `Contact ${BRAND}`,
-    body: `<p>Pick an enquiry type and tell us what you need — the right specialist will get back to you.</p>`,
+    body: `<p>Pick an enquiry type and tell us what you need — the right specialist will get back to you.</p>
+<h2>Visiting Xolnet in Sambalpur</h2><p>${BRAND} (Xolnet) is at Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004, India. The office is open Monday to Saturday, 9:30 am to 6:30 pm. Call <a href="tel:+919692791725">+91 9692791725</a> or email <a href="mailto:info@xolnet.in">info@xolnet.in</a> before you visit and we will make sure the right person is available. <a href="https://maps.google.com/?cid=12579662944565127365">Open Xolnet on Google Maps</a>.</p>
+<h2>Which enquiry should I choose?</h2>${list([
+      "Digital Marketing or Website Development: SEO, social media, ads, branding or a new website.",
+      "IT Product Sales: laptops, desktops, accessories or a bulk quotation for your office.",
+      "IT Training or Corporate Training: courses at XOLNET Academy for yourself or your team.",
+    ])}`,
   },
 ];
 

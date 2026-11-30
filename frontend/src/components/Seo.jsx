@@ -32,12 +32,12 @@ const PAGES = {
     description: "Client projects by XOLNET Technologies, Sambalpur: websites, branding and digital marketing for businesses across Odisha.",
   },
   "/about": {
-    title: `About Us | ${BRAND}`,
-    description: "About XOLNET Technologies Private Limited (Xolnet), a Sambalpur, Odisha company for digital marketing, IT products and IT training.",
+    title: `About Xolnet | ${BRAND}`,
+    description: "Xolnet is XOLNET Technologies Private Limited, a Sambalpur, Odisha company for digital marketing, website development, IT products and IT training.",
   },
   "/contact": {
-    title: `Contact Us | ${BRAND}`,
-    description: "Contact XOLNET Technologies Private Limited: info@xolnet.in, +91 9692791725, Pragati Vihar, Ainthapali, Sambalpur, Odisha.",
+    title: `Contact Xolnet, Sambalpur | ${BRAND}`,
+    description: "Contact Xolnet (XOLNET Technologies Private Limited): info@xolnet.in, +91 9692791725, Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004.",
   },
 };
 

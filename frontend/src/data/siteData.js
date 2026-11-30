@@ -59,6 +59,10 @@ export const JOURNEY = [
 
 export const COMPANY = {
   name: "XOLNET Technologies",
+  legalName: "XOLNET Technologies Private Limited",
+  cin: "U62090OD2026PTC056154",
+  incorporated: "10 November 2026",
+  postalCode: "768004",
   tagline: "Engineered for Growth. Hardware for Power. Mastery for Tomorrow.",
   email: "info@xolnet.in",
   phone: "9692791725",

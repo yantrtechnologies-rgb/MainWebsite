@@ -66,7 +66,7 @@ export const COMPANY = {
   tagline: "Engineered for Growth. Hardware for Power. Mastery for Tomorrow.",
   email: "info@xolnet.in",
   phone: "9692791725",
-  address: "Pragati Vihar, Ainthapali, Sambalpur, Odisha",
+  address: "C/o Deenabandhu Patel, Pragati Vihar, Ainthapali, Sambalpur, Odisha",
   hours: "Mon–Sat, 9:30am – 6:30pm",
   reviewUrl: "https://g.page/r/CcXo8lTM8JOuEBM/review",
   mapsUrl: "https://maps.google.com/?cid=12579662944565127365",

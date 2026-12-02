@@ -217,7 +217,7 @@ def _customer_email_html(p: "EnquiryInput", enquiry_id: str) -> str:
         '<p style="color:#475569;font-size:13px;margin:0;line-height:1.7">'
         f'Email: <a href="mailto:{PRIMARY_EMAIL}" style="color:#2563EB">{PRIMARY_EMAIL}</a><br>'
         'Phone / WhatsApp: <a href="tel:+919692791725" style="color:#2563EB">+91 9692791725</a><br>'
-        'Office: Pragati Vihar, Ainthapali, Sambalpur, Odisha</p>'
+        'Office: C/o Deenabandhu Patel, Pragati Vihar, Ainthapali, Sambalpur, Odisha</p>'
         '<p style="font-size:12px;color:#94a3b8;margin-top:24px">You received this because you submitted an enquiry on the XOLNET Technologies website.</p>'
         '</td></tr></table></td></tr></table>'
     )

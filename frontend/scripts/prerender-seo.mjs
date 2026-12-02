@@ -12,7 +12,7 @@ const template = fs.readFileSync(path.join(buildDir, "index.html"), "utf8");
 
 const SITE = "https://www.xolnet.in";
 const BRAND = "XOLNET Technologies Private Limited";
-const CONTACT = `<p>Contact ${BRAND}: <a href="mailto:info@xolnet.in">info@xolnet.in</a> · <a href="tel:+919692791725">+91 9692791725</a> · Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004, India. Open Monday to Saturday, 9:30 am to 6:30 pm. <a href="https://g.page/r/CcXo8lTM8JOuEBM/review">Review us on Google</a>.</p>`;
+const CONTACT = `<p>Contact ${BRAND}: <a href="mailto:info@xolnet.in">info@xolnet.in</a> · <a href="tel:+919692791725">+91 9692791725</a> · C/o Deenabandhu Patel, Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004, India. Open Monday to Saturday, 9:30 am to 6:30 pm. <a href="https://g.page/r/CcXo8lTM8JOuEBM/review">Review us on Google</a>.</p>`;
 const SOCIAL = `<p>Follow XOLNET Technologies: <a href="https://www.linkedin.com/company/xolnet-technologies-pvt-ltd/" rel="me">LinkedIn</a> · <a href="https://x.com/xolnettech" rel="me">X (Twitter)</a> · <a href="https://www.instagram.com/xolnettechnologies/" rel="me">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61595691696048" rel="me">Facebook</a></p>`;
 const NAV = `<nav><a href="/">Home</a> · <a href="/digital-marketing">Digital Marketing</a> · <a href="/website-development">Web Development</a> · <a href="/it-products">IT Products</a> · <a href="/it-training">IT Training</a> · <a href="/work">Our Work</a> · <a href="/about">About XOLNET</a> · <a href="/contact">Contact</a></nav>`;
 
@@ -85,14 +85,14 @@ const PAGES = [
       `Legal name: ${BRAND}`,
       "Company ID (CIN): U62090OD2026PTC056154",
       "Incorporated: 10 November 2026, India",
-      "Based in: Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004, India",
+      "Based in: C/o Deenabandhu Patel, Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004, India",
       "What we do: digital marketing, website development, IT products and IT training (XOLNET Academy)",
       "Website: www.xolnet.in",
     ])}
 <h2>Questions about the name</h2>
 <h3>What is Xolnet?</h3><p>Xolnet is the short name of ${BRAND}, a company in Sambalpur, Odisha. It runs a digital marketing agency, an IT products store and an IT training academy called XOLNET Academy.</p>
 <h3>Is Xolnet the same as XOLNET Technologies?</h3><p>Yes. Xolnet, XOLNET and XOLNET Technologies all refer to ${BRAND}. The official website is www.xolnet.in.</p>
-<h3>Where is Xolnet located?</h3><p>Our office is at Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004. We work with businesses and students in Sambalpur, Bhubaneswar and across Odisha.</p>
+<h3>Where is Xolnet located?</h3><p>Our office is at C/o Deenabandhu Patel, Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004. We work with businesses and students in Sambalpur, Bhubaneswar and across Odisha.</p>
 <p>Find Xolnet on <a href="https://maps.google.com/?cid=12579662944565127365">Google Maps</a>.</p>`,
   },
   {
@@ -101,7 +101,7 @@ const PAGES = [
     description: "Contact Xolnet (XOLNET Technologies Private Limited): info@xolnet.in, +91 9692791725, Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004.",
     h1: `Contact ${BRAND}`,
     body: `<p>Pick an enquiry type and tell us what you need — the right specialist will get back to you.</p>
-<h2>Visiting Xolnet in Sambalpur</h2><p>${BRAND} (Xolnet) is at Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004, India. The office is open Monday to Saturday, 9:30 am to 6:30 pm. Call <a href="tel:+919692791725">+91 9692791725</a> or email <a href="mailto:info@xolnet.in">info@xolnet.in</a> before you visit and we will make sure the right person is available. <a href="https://maps.google.com/?cid=12579662944565127365">Open Xolnet on Google Maps</a>.</p>
+<h2>Visiting Xolnet in Sambalpur</h2><p>${BRAND} (Xolnet) is at C/o Deenabandhu Patel, Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004, India. The office is open Monday to Saturday, 9:30 am to 6:30 pm. Call <a href="tel:+919692791725">+91 9692791725</a> or email <a href="mailto:info@xolnet.in">info@xolnet.in</a> before you visit and we will make sure the right person is available. <a href="https://maps.google.com/?cid=12579662944565127365">Open Xolnet on Google Maps</a>.</p>
 <h2>Which enquiry should I choose?</h2>${list([
       "Digital Marketing or Website Development: SEO, social media, ads, branding or a new website.",
       "IT Product Sales: laptops, desktops, accessories or a bulk quotation for your office.",
@@ -113,7 +113,7 @@ const PAGES = [
 // Page-specific JSON-LD, added next to the site-wide Organization / ProfessionalService / WebSite block.
 // The @id values point back to the nodes in index.html.
 const AREA = [{ "@type": "City", name: "Sambalpur" }, { "@type": "City", name: "Bhubaneswar" }, { "@type": "State", name: "Odisha" }];
-const ADDRESS = { "@type": "PostalAddress", streetAddress: "Pragati Vihar, Ainthapali", addressLocality: "Sambalpur", addressRegion: "Odisha", postalCode: "768004", addressCountry: "IN" };
+const ADDRESS = { "@type": "PostalAddress", streetAddress: "C/o Deenabandhu Patel, Pragati Vihar, Ainthapali", addressLocality: "Sambalpur", addressRegion: "Odisha", postalCode: "768004", addressCountry: "IN" };
 const breadcrumb = (page, name) => ({
   "@type": "BreadcrumbList",
   itemListElement: [

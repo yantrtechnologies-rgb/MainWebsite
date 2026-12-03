@@ -5,6 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { POLICIES, POLICY_UPDATED } from "../src/data/policies.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const buildDir = path.resolve(here, "../build");
@@ -15,6 +16,7 @@ const BRAND = "XOLNET Technologies Private Limited";
 const CONTACT = `<p>Contact ${BRAND}: <a href="mailto:info@xolnet.in">info@xolnet.in</a> · <a href="tel:+919692791725">+91 9692791725</a> · C/o Deenabandhu Patel, Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004, India. Open Monday to Saturday, 9:30 am to 6:30 pm. <a href="https://g.page/r/CcXo8lTM8JOuEBM/review">Review us on Google</a>.</p>`;
 const SOCIAL = `<p>Follow XOLNET Technologies: <a href="https://www.linkedin.com/company/xolnet-technologies-pvt-ltd/" rel="me">LinkedIn</a> · <a href="https://x.com/xolnettech" rel="me">X (Twitter)</a> · <a href="https://www.instagram.com/xolnettechnologies/" rel="me">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61595691696048" rel="me">Facebook</a></p>`;
 const NAV = `<nav><a href="/">Home</a> · <a href="/digital-marketing">Digital Marketing</a> · <a href="/website-development">Web Development</a> · <a href="/it-products">IT Products</a> · <a href="/it-training">IT Training</a> · <a href="/work">Our Work</a> · <a href="/about">About XOLNET</a> · <a href="/contact">Contact</a></nav>`;
+const POLICY_NAV = `<p>${POLICIES.map((p) => `<a href="${p.path}">${p.label}</a>`).join(" · ")} · <a href="/contact">Contact Us</a></p>`;
 
 const list = (items) => `<ul>${items.map((i) => `<li>${i}</li>`).join("")}</ul>`;
 
@@ -110,6 +112,18 @@ const PAGES = [
   },
 ];
 
+// Policy pages: the same text the React page shows (src/data/policies.js).
+const text = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+for (const p of POLICIES) {
+  PAGES.push({
+    path: p.path,
+    title: `${p.title} | ${BRAND}`,
+    description: p.description,
+    h1: `${p.title} – ${BRAND}`,
+    body: `<p>Last updated: ${POLICY_UPDATED}</p><p>${text(p.intro)}</p>${p.sections.map((s) => `<h2>${text(s.h)}</h2>${(s.p || []).map((t) => `<p>${text(t)}</p>`).join("")}${s.list ? list(s.list.map(text)) : ""}`).join("")}`,
+  });
+}
+
 // Page-specific JSON-LD, added next to the site-wide Organization / ProfessionalService / WebSite block.
 // The @id values point back to the nodes in index.html.
 const AREA = [{ "@type": "City", name: "Sambalpur" }, { "@type": "City", name: "Bhubaneswar" }, { "@type": "State", name: "Odisha" }];
@@ -197,7 +211,7 @@ for (const page of PAGES) {
     html,
     // The fallback holds no nested <div>, so its closing tag is the first </div> followed by a script or </body>.
     /<div id="root">[\s\S]*?<\/div>(\s*(?:<script|<\/body>))/,
-    `<div id="root">\n<header><h1>${page.h1}</h1></header>\n${NAV}\n<main>${page.body}</main>\n<footer>${CONTACT}${SOCIAL}<p>© ${new Date().getFullYear()} ${BRAND}. All rights reserved.</p></footer>\n</div>$1`,
+    `<div id="root">\n<header><h1>${page.h1}</h1></header>\n${NAV}\n<main>${page.body}</main>\n<footer>${CONTACT}${SOCIAL}${POLICY_NAV}<p>© ${new Date().getFullYear()} ${BRAND}. All rights reserved.</p></footer>\n</div>$1`,
     "#root fallback"
   );
   if (SCHEMA[page.path]) html = replaceOnce(html, /<\/head>/, schemaTag(SCHEMA[page.path]), "</head>");

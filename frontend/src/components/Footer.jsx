@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { Mail, MapPin, Phone, Linkedin, Twitter, Instagram, Facebook } from "lucide-react";
 import { COMPANY } from "@/data/siteData";
+import { POLICIES } from "@/data/policies";
 
 const COLS = [
   { title: "Digital Marketing", to: "/digital-marketing", links: ["SEO", "Social Media", "Performance Ads", "Branding", { label: "Web Development", to: "/website-development" }] },
@@ -58,9 +59,8 @@ export const Footer = () => {
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 mt-8 pt-6 border-t border-white/10">
           <p className="text-xs text-slate-500">© {new Date().getFullYear()} XOLNET Technologies Private Limited. All rights reserved.</p>
           <div className="flex flex-wrap gap-4 text-xs text-slate-500">
-            {["Privacy Policy", "Terms & Conditions", "Refund Policy", "Shipping Policy", "Warranty & Returns"].map((p) => (
-              // Plain text until each policy has its own page: href="#" links are dead ends for visitors and crawlers.
-              <span key={p}>{p}</span>
+            {[...POLICIES.map((p) => [p.label, p.path]), ["Contact Us", "/contact"]].map(([label, to]) => (
+              <Link key={to} to={to} data-testid={`footer-policy-${slug(label)}`} className="hover:text-white transition-colors">{label}</Link>
             ))}
           </div>
         </div>

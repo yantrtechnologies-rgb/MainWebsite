@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
+import { POLICIES } from "@/data/policies";
 
 const SITE = "https://www.xolnet.in";
 const BRAND = "XOLNET Technologies Private Limited";
@@ -40,6 +41,8 @@ const PAGES = {
     description: "Contact Xolnet (XOLNET Technologies Private Limited): info@xolnet.in, +91 9692791725, Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004.",
   },
 };
+
+for (const p of POLICIES) PAGES[p.path] = { title: `${p.title} | ${BRAND}`, description: p.description };
 
 const setMeta = (selector, attr, key, value) => {
   let el = document.head.querySelector(selector);

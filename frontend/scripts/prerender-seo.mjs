@@ -251,7 +251,7 @@ for (const page of PAGES) {
     html,
     // The fallback holds no nested <div>, so its closing tag is the first </div> followed by a script or </body>.
     /<div id="root">[\s\S]*?<\/div>(\s*(?:<script|<\/body>))/,
-    `<div id="root">\n<header><h1>${page.h1}</h1></header>\n${NAV}\n<main>${page.body}</main>\n<footer>${CONTACT}${SOCIAL}${POLICY_NAV}<p>© ${new Date().getFullYear()} ${BRAND}. All rights reserved.</p></footer>\n</div>$1`,
+    `<div id="root">\n<section class="static-copy">\n<header><h1>${page.h1}</h1></header>\n${NAV}\n<main>${page.body}</main>\n<footer>${CONTACT}${SOCIAL}${POLICY_NAV}<p>© ${new Date().getFullYear()} ${BRAND}. All rights reserved.</p></footer>\n</section>\n</div>$1`,
     "#root fallback"
   );
   if (SCHEMA[page.path]) html = replaceOnce(html, /<\/head>/, schemaTag(SCHEMA[page.path]), "</head>");
@@ -279,7 +279,7 @@ for (const page of PAGES) {
   html = replaceOnce(
     html,
     /<div id="root">[\s\S]*?<\/div>(\s*(?:<script|<\/body>))/,
-    `<div id="root">\n<header><h1>Page not found</h1></header>\n${NAV}\n<main><p>This page does not exist. Use the links above, or go to the <a href="/">XOLNET Technologies homepage</a>.</p></main>\n<footer>${CONTACT}</footer>\n</div>$1`,
+    `<div id="root">\n<section class="static-copy">\n<header><h1>Page not found</h1></header>\n${NAV}\n<main><p>This page does not exist. Use the links above, or go to the <a href="/">XOLNET Technologies homepage</a>.</p></main>\n<footer>${CONTACT}</footer>\n</section>\n</div>$1`,
     "#root fallback"
   );
   fs.writeFileSync(path.join(buildDir, "404.html"), html);

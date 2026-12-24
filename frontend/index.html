@@ -5,6 +5,26 @@
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#000000" />
         <meta name="description" content="XOLNET Technologies (Xolnet), Sambalpur, Odisha: digital marketing, website development, IT products and AI & computer training courses." />
+        <!-- Loading screen. The plain text inside #root is for search engines and visitors without
+             JavaScript; without this it flashes on screen, unstyled, until React replaces it.
+             It is shown again if the app's script fails or has not started after 15 seconds. -->
+        <style>
+            .static-copy { max-width: 48rem; margin: 0 auto; padding: 2rem 1.25rem; font: 16px/1.6 system-ui, sans-serif; }
+            .app-loading .static-copy { position: fixed; inset: 0; max-width: none; margin: 0; padding: 0; overflow: hidden; background: #0B0F19; }
+            .app-loading .static-copy > * { visibility: hidden; }
+            .app-loading .static-copy::before { content: "XOLNET"; position: absolute; top: 50%; left: 0; right: 0; margin-top: -2.5rem; text-align: center; color: #fff; font: 800 1.75rem/1 Outfit, system-ui, sans-serif; letter-spacing: .04em; }
+            .app-loading .static-copy::after { content: ""; position: absolute; top: 50%; left: 50%; width: 1.75rem; height: 1.75rem; margin: .5rem 0 0 -.875rem; border: 3px solid rgba(255, 255, 255, .2); border-top-color: #84CC16; border-radius: 50%; animation: static-copy-spin .8s linear infinite; }
+            @keyframes static-copy-spin { to { transform: rotate(360deg); } }
+        </style>
+        <script>
+            (function () {
+                var root = document.documentElement;
+                var showText = function () { root.classList.remove("app-loading"); };
+                root.classList.add("app-loading");
+                setTimeout(showText, 15000);
+                window.addEventListener("error", function (e) { if (e.target && e.target.tagName === "SCRIPT") showText(); }, true);
+            })();
+        </script>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet" />
@@ -125,6 +145,7 @@
     <body>
         <noscript>You need to enable JavaScript to run this app.</noscript>
         <div id="root">
+            <section class="static-copy">
             <!-- Plain-HTML fallback for search engines; React replaces this on load -->
             <header>
                 <h1>Transforming Brands, Equipping Teams &amp; Educating Tech Leaders – XOLNET Technologies Private Limited</h1>
@@ -139,6 +160,7 @@
                 <a href="/contact">Contact</a>
             </nav>
             <p>Contact XOLNET Technologies Private Limited: info@xolnet.in · +91 9692791725 · C/o Deenabandhu Patel, Pragati Vihar, Ainthapali, Sambalpur, Odisha.</p>
+            </section>
         </div>
         <script type="module" src="/src/index.js"></script>
     </body>

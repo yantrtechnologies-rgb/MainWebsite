@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { POLICIES } from "@/data/policies";
 import { LANDING_PAGES } from "@/data/landingPages";
+import { PRODUCTS_PAGE } from "@/data/products";
 
 const SITE = "https://www.xolnet.in";
 const BRAND = "XOLNET Technologies Private Limited";
@@ -43,6 +44,7 @@ const PAGES = {
   },
 };
 
+PAGES[PRODUCTS_PAGE.path] = { title: PRODUCTS_PAGE.title, description: PRODUCTS_PAGE.description };
 for (const p of LANDING_PAGES) PAGES[p.path] = { title: p.title, description: p.description };
 for (const p of POLICIES) PAGES[p.path] = { title: `${p.title} | Xolnet`, description: p.description };
 

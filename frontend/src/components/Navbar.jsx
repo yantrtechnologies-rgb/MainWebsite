@@ -9,6 +9,7 @@ const LINKS = [
   { to: "/website-development", label: "Web Development" },
   { to: "/it-products", label: "IT Products" },
   { to: "/it-training", label: "IT Training" },
+  { to: "/products", label: "Products" },
   { to: "/work", label: "Our Work" },
   { to: "/about", label: "About" },
   { to: "/contact", label: "Contact" },
@@ -41,7 +42,7 @@ export const Navbar = () => {
           <span className="font-display font-extrabold text-xl tracking-tight text-white">XOLNET</span>
         </Link>
 
-        <div className="hidden lg:flex items-center gap-1">
+        <div className="hidden xl:flex items-center gap-1">
           {LINKS.map((l) => (
             <NavLink
               key={l.to}
@@ -88,7 +89,7 @@ export const Navbar = () => {
           <button
             data-testid="mobile-menu-toggle"
             onClick={() => setOpen((o) => !o)}
-            className="lg:hidden grid place-items-center w-10 h-10 rounded-md text-white hover:bg-white/10"
+            className="xl:hidden grid place-items-center w-10 h-10 rounded-md text-white hover:bg-white/10"
             aria-label="Menu"
           >
             {open ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -97,7 +98,7 @@ export const Navbar = () => {
       </nav>
 
       {open && (
-        <div data-testid="mobile-menu" className="lg:hidden bg-[#0B0F19] border-t border-white/10 px-4 py-4 space-y-1">
+        <div data-testid="mobile-menu" className="xl:hidden bg-[#0B0F19] border-t border-white/10 px-4 py-4 space-y-1">
           {LINKS.map((l) => (
             <NavLink
               key={l.to}

@@ -7,6 +7,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { POLICIES, POLICY_UPDATED } from "../src/data/policies.js";
 import { LANDING_PAGES, landingPathFor, linkLabel } from "../src/data/landingPages.js";
+import { PRODUCTS, PRODUCTS_PAGE } from "../src/data/products.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const buildDir = path.resolve(here, "../build");
@@ -16,7 +17,7 @@ const SITE = "https://www.xolnet.in";
 const BRAND = "XOLNET Technologies Private Limited";
 const CONTACT = `<p>Contact ${BRAND}: <a href="mailto:info@xolnet.in">info@xolnet.in</a> · <a href="tel:+919692791725">+91 9692791725</a> · C/o Deenabandhu Patel, Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004, India. Open Monday to Saturday, 9:30 am to 6:30 pm. <a href="https://g.page/r/CcXo8lTM8JOuEBM/review">Review us on Google</a>.</p>`;
 const SOCIAL = `<p>Follow XOLNET Technologies: <a href="https://www.linkedin.com/company/xolnet-technologies-pvt-ltd/" rel="me">LinkedIn</a> · <a href="https://x.com/xolnettech" rel="me">X (Twitter)</a> · <a href="https://www.instagram.com/xolnettechnologies/" rel="me">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61595691696048" rel="me">Facebook</a></p>`;
-const NAV = `<nav><a href="/">Home</a> · <a href="/digital-marketing">Digital Marketing</a> · <a href="/website-development">Web Development</a> · <a href="/it-products">IT Products</a> · <a href="/it-training">IT Training</a> · <a href="/work">Our Work</a> · <a href="/about">About XOLNET</a> · <a href="/contact">Contact</a></nav>`;
+const NAV = `<nav><a href="/">Home</a> · <a href="/digital-marketing">Digital Marketing</a> · <a href="/website-development">Web Development</a> · <a href="/it-products">IT Products</a> · <a href="/it-training">IT Training</a> · <a href="/products">Products</a> · <a href="/work">Our Work</a> · <a href="/about">About XOLNET</a> · <a href="/contact">Contact</a></nav>`;
 const POLICY_NAV = `<p>${POLICIES.map((p) => `<a href="${p.path}">${p.label}</a>`).join(" · ")} · <a href="/contact">Contact Us</a></p>`;
 
 const list = (items) => `<ul>${items.map((i) => `<li>${i}</li>`).join("")}</ul>`;
@@ -68,6 +69,11 @@ const PAGES = [
     h1: "IT & AI Training Courses in Sambalpur – XOLNET Academy",
     body: `<p>Learn today, build tomorrow. Job-ready IT courses with hands-on projects, mentorship from industry experts and flexible online and classroom batches.</p>${list(["Full Stack Development", "Python Programming", "Core & Advanced Java", "Networking (CCNA)", "Cyber Security", "Artificial Intelligence", "Database Management", "ITIL Foundation", "Digital Marketing"])}
 <p>Corporate training: custom cohorts, on-site or instructor-led online. Book a free counselling session to pick the right track.</p>`,
+  },
+  {
+    ...PRODUCTS_PAGE,
+    body: `<p>${PRODUCTS_PAGE.intro}</p>${PRODUCTS.map((p) => `
+<h2>${p.name} – ${p.kind}</h2><p>${p.headline} ${p.text}</p>${list(p.features.map(([name, desc]) => `${name}: ${desc}`))}<p>Made for: ${p.audience}. ${p.price}. ${p.priceNote}. <a href="${p.url}">${p.cta}</a> · <a href="${p.plansUrl}">See ${p.name} plans</a></p>`).join("")}`,
   },
   {
     path: "/work",
@@ -204,6 +210,15 @@ const SCHEMA = {
       itemListElement: COURSES.map(([name, description], i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Course", name, description, url: `${SITE}${landingPathFor("course", name)}`, provider: { "@id": ACADEMY } } })),
     },
     breadcrumb("/it-training", "IT Training"),
+  ],
+  "/products": [
+    ...PRODUCTS.map((p) => ({
+      "@type": "SoftwareApplication", "@id": `${SITE}/products#${p.id}`, name: p.name, description: p.text, url: p.url,
+      applicationCategory: p.category, operatingSystem: "Web", featureList: p.features.map(([name]) => name),
+      offers: { "@type": "Offer", price: p.offer.low, priceCurrency: p.offer.currency, url: p.plansUrl },
+      publisher: { "@id": `${SITE}/#organization` },
+    })),
+    breadcrumb("/products", "Products"),
   ],
   "/work": [webPage("/work", "CollectionPage", "Our Work | XOLNET Technologies"), breadcrumb("/work", "Our Work")],
   "/about": [webPage("/about", "AboutPage", "About XOLNET Technologies"), breadcrumb("/about", "About")],

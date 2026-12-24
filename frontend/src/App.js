@@ -11,6 +11,7 @@ import DigitalMarketing from "@/pages/DigitalMarketing";
 import WebsiteDevelopment from "@/pages/WebsiteDevelopment";
 import ITProducts from "@/pages/ITProducts";
 import ITTraining from "@/pages/ITTraining";
+import Products from "@/pages/Products";
 import Work from "@/pages/Work";
 import About from "@/pages/About";
 import Contact from "@/pages/Contact";
@@ -39,6 +40,7 @@ function App() {
                 <Route path="/website-development" element={<WebsiteDevelopment />} />
                 <Route path="/it-products" element={<ITProducts />} />
                 <Route path="/it-training" element={<ITTraining />} />
+                <Route path="/products" element={<Products />} />
                 <Route path="/work" element={<Work />} />
                 <Route path="/about" element={<About />} />
                 <Route path="/contact" element={<Contact />} />

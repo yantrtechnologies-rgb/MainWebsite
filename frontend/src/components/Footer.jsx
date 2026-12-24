@@ -4,6 +4,7 @@ import { Mail, MapPin, Phone, Linkedin, Twitter, Instagram, Facebook } from "luc
 import { COMPANY } from "@/data/siteData";
 import { POLICIES } from "@/data/policies";
 import { LANDING_PAGES } from "@/data/landingPages";
+import { PRODUCTS } from "@/data/products";
 
 const COURSE_PAGES = LANDING_PAGES.filter((p) => p.type === "course");
 
@@ -11,6 +12,7 @@ const COLS = [
   { title: "Digital Marketing", to: "/digital-marketing", links: [{ label: "SEO Services", to: "/seo-services-sambalpur" }, { label: "Social Media", to: "/social-media-marketing-sambalpur" }, { label: "Google & Meta Ads", to: "/google-ads-meta-ads-sambalpur" }, "Branding", { label: "Web Development", to: "/website-development" }] },
   { title: "IT Products", to: "/it-products", links: [{ label: "Laptops & Desktops", to: "/laptops-desktops-sambalpur" }, "Monitors", "Printers", "Networking", "Accessories"] },
   { title: "Training Academy", to: "/it-training", links: COURSE_PAGES.map((p) => ({ label: p.label, to: p.path })) },
+  { title: "Our Software", to: "/products", links: PRODUCTS.map((p) => p.name) },
 ];
 
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
@@ -19,7 +21,7 @@ export const Footer = () => {
   return (
     <footer data-testid="site-footer" className="relative bg-[#0B0F19] text-slate-300 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-5 gap-10">
+        <div className="grid grid-cols-1 lg:grid-cols-6 gap-10">
           <div className="lg:col-span-2">
             <Link to="/" data-testid="footer-brand-logo" className="flex items-center gap-2 mb-4">
               <img src="/xolnet-logo.png" alt="XOLNET Technologies logo" className="w-9 h-9 rounded-lg object-contain" />

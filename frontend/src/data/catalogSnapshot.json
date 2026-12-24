@@ -1,0 +1,655 @@
+{
+  "courses": [
+    {
+      "id": "c95b1fce-034d-488e-90fc-689b8f645b12",
+      "mode": "Online & Offline",
+      "badge": "Job Oriented",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
+      "level": "Beginner → Advanced",
+      "order": 0,
+      "title": "Digital Marketing",
+      "topics": [
+        "SEO",
+        "Social Media",
+        "Google Ads",
+        "Analytics"
+      ],
+      "duration": "3 Months",
+      "description": "SEO, social media, Google & Meta ads, content and analytics — run real campaigns end to end."
+    },
+    {
+      "id": "9558bdf8-567a-4e9b-bb15-d15027432bae",
+      "mode": "Online & Offline",
+      "badge": "Certification Prep",
+      "image": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=80",
+      "level": "Beginner",
+      "order": 1,
+      "title": "ITIL Foundation",
+      "topics": [
+        "ITIL 4",
+        "Service Desk",
+        "Incident Mgmt",
+        "Change Mgmt"
+      ],
+      "duration": "4 Weeks",
+      "description": "Learn IT service management best practices and prepare for the ITIL 4 Foundation certification."
+    },
+    {
+      "id": "c4fba9f0-6431-425c-ad28-17dc1341feed",
+      "mode": "Online & Offline",
+      "badge": "Hands-on Labs",
+      "image": "https://images.unsplash.com/photo-1680691257251-5fead813b73e?auto=format&fit=crop&w=800&q=80",
+      "level": "Beginner → Intermediate",
+      "order": 2,
+      "title": "Networking (CCNA)",
+      "topics": [
+        "TCP/IP",
+        "Routing",
+        "Switching",
+        "Firewalls"
+      ],
+      "duration": "3 Months",
+      "description": "Routing, switching, subnetting, Wi-Fi and network security with hands-on lab practice."
+    },
+    {
+      "id": "8667b8cf-a799-4c03-92ed-4e3d5e3bd459",
+      "mode": "Online & Offline",
+      "badge": "Practical Projects",
+      "image": "https://images.unsplash.com/photo-1695668548342-c0c1ad479aee?auto=format&fit=crop&w=800&q=80",
+      "level": "Beginner → Intermediate",
+      "order": 3,
+      "title": "Database Management",
+      "topics": [
+        "SQL",
+        "MySQL",
+        "Oracle",
+        "MongoDB"
+      ],
+      "duration": "2 Months",
+      "description": "Design, query and manage databases with SQL, MySQL, Oracle and MongoDB."
+    },
+    {
+      "id": "9d3d97dc-fafb-4c54-ba1a-310adfc9cf81",
+      "mode": "Online & Offline",
+      "badge": "Placement Support",
+      "image": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=800&q=80",
+      "level": "Beginner → Advanced",
+      "order": 4,
+      "title": "Core & Advanced Java",
+      "topics": [
+        "Core Java",
+        "OOP",
+        "JDBC",
+        "Spring Boot"
+      ],
+      "duration": "4 Months",
+      "description": "Object-oriented programming, collections, JDBC, Spring Boot and building real applications."
+    },
+    {
+      "id": "7033637d-baad-41ea-ad7a-5518dfd83135",
+      "mode": "Online & Offline",
+      "badge": "Most Popular",
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "level": "Beginner → Advanced",
+      "order": 5,
+      "title": "Python Programming",
+      "topics": [
+        "Python",
+        "Django",
+        "Automation",
+        "Pandas"
+      ],
+      "duration": "3 Months",
+      "description": "From Python basics to automation, Django web apps and data handling."
+    },
+    {
+      "id": "b3b70efe-bf11-4603-90fe-75c2a34f5b62",
+      "mode": "Online & Offline",
+      "badge": "Placement Support",
+      "image": "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=800&q=80",
+      "level": "Beginner → Advanced",
+      "order": 6,
+      "title": "Full Stack Development",
+      "topics": [
+        "HTML/CSS",
+        "React",
+        "Node.js",
+        "MongoDB"
+      ],
+      "duration": "6 Months",
+      "description": "Build complete web apps — HTML, CSS, JavaScript, React, Node.js and databases."
+    },
+    {
+      "id": "a0986d2d-0068-4740-b762-252cc7226c6e",
+      "mode": "Online & Offline",
+      "badge": "Hands-on Labs",
+      "image": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?auto=format&fit=crop&w=800&q=80",
+      "level": "Intermediate",
+      "order": 7,
+      "title": "Cyber Security",
+      "topics": [
+        "Ethical Hacking",
+        "Kali Linux",
+        "SIEM",
+        "VAPT"
+      ],
+      "duration": "3 Months",
+      "description": "Ethical hacking, network defence, threat analysis and security tools in real lab environments."
+    },
+    {
+      "id": "572d564e-dbc1-46a2-b517-34cd5ae27b3a",
+      "mode": "Online & Offline",
+      "badge": "Future Ready",
+      "image": "https://images.unsplash.com/photo-1737644467636-6b0053476bb2?auto=format&fit=crop&w=800&q=80",
+      "level": "Intermediate → Advanced",
+      "order": 8,
+      "title": "Artificial Intelligence",
+      "topics": [
+        "Machine Learning",
+        "Deep Learning",
+        "GenAI",
+        "Python"
+      ],
+      "duration": "4 Months",
+      "description": "Machine learning, deep learning and generative AI with Python and real-world projects."
+    }
+  ],
+  "packages": [
+    {
+      "id": "df05e578-d5aa-4722-8277-32c6b05cdea9",
+      "icon": "Search",
+      "badge": "",
+      "image": "",
+      "order": 0,
+      "title": "Search Engine Optimization",
+      "features": [
+        "Keyword research",
+        "On-page & technical SEO",
+        "Local SEO / Google Business",
+        "Monthly ranking report"
+      ],
+      "description": "Technical SEO, content and authority building to win high-intent search traffic."
+    },
+    {
+      "id": "0332a268-53f7-4343-a327-51d7c439cbdd",
+      "icon": "Share2",
+      "badge": "",
+      "image": "",
+      "order": 1,
+      "title": "Social Media Marketing",
+      "features": [
+        "Content calendar",
+        "Posts, reels & stories",
+        "Community management",
+        "Monthly insights"
+      ],
+      "description": "Always-on content systems that build communities and compound reach."
+    },
+    {
+      "id": "f46570f7-5c1d-4903-b875-334b99835913",
+      "icon": "Target",
+      "badge": "",
+      "image": "",
+      "order": 2,
+      "title": "Performance Marketing",
+      "features": [
+        "Google & Meta ads setup",
+        "Audience targeting",
+        "A/B creative testing",
+        "Conversion tracking"
+      ],
+      "description": "ROI-obsessed paid media across Google, Meta and beyond."
+    },
+    {
+      "id": "09855dfd-6a7d-48a8-b0cd-927b782c2c3c",
+      "icon": "Palette",
+      "badge": "",
+      "image": "",
+      "order": 3,
+      "title": "Brand Strategy & Identity",
+      "features": [
+        "Logo & brand kit",
+        "Brand guidelines",
+        "Messaging framework",
+        "Stationery design"
+      ],
+      "description": "Positioning, messaging and visual systems that make you unmistakable."
+    },
+    {
+      "id": "777ae270-08ba-4c79-b340-75726342e8fc",
+      "icon": "Clapperboard",
+      "badge": "",
+      "image": "",
+      "order": 4,
+      "title": "Creative & Video Production",
+      "features": [
+        "Reels & short videos",
+        "Ad creatives",
+        "Product shoots",
+        "Motion graphics"
+      ],
+      "description": "Scroll-stopping reels, ads and brand films produced in-house."
+    },
+    {
+      "id": "2351f0fc-e494-4434-a153-d5ea8414bc99",
+      "icon": "Code2",
+      "badge": "",
+      "image": "",
+      "order": 5,
+      "title": "Website Design & Development",
+      "features": [
+        "Responsive design",
+        "SEO-ready build",
+        "Landing pages",
+        "Maintenance support"
+      ],
+      "description": "Fast, conversion-first websites and landing pages built to scale."
+    },
+    {
+      "id": "31f7e1de-769e-4fc2-a586-38bb16966fb9",
+      "icon": "PenTool",
+      "badge": "",
+      "image": "",
+      "order": 6,
+      "title": "Content Marketing",
+      "features": [
+        "Blogs & articles",
+        "Copywriting",
+        "Lead magnets",
+        "Content strategy"
+      ],
+      "description": "Editorial engines that attract, educate and convert your audience."
+    },
+    {
+      "id": "14551548-8c17-429d-a86f-635c13477540",
+      "icon": "Mail",
+      "badge": "",
+      "image": "",
+      "order": 7,
+      "title": "Email & Marketing Automation",
+      "features": [
+        "Email campaigns",
+        "WhatsApp broadcasts",
+        "Automated journeys",
+        "List management"
+      ],
+      "description": "Lifecycle flows that nurture leads into loyal customers."
+    },
+    {
+      "id": "d40540eb-42dd-4dfb-bf6c-baf60bcef9d2",
+      "icon": "LineChart",
+      "badge": "",
+      "image": "",
+      "order": 8,
+      "title": "Analytics & CRO",
+      "features": [
+        "GA4 & tag setup",
+        "Dashboards",
+        "Funnel analysis",
+        "Conversion optimisation"
+      ],
+      "description": "Measurement, experimentation and optimization for compounding gains."
+    }
+  ],
+  "products": [
+    {
+      "id": "6fbb8497-dafe-4558-a784-b7de0e809c8f",
+      "name": "Hard Disks & SSDs",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1531492746076-161ca9bcad58?auto=format&fit=crop&w=800&q=80",
+      "order": 0,
+      "category": "Storage",
+      "description": "Hard disks and SSDs from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "ce0e9c53-a090-415d-ac5a-59bd0fe1867f",
+      "name": "CPU",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "order": 1,
+      "category": "Components",
+      "description": "CPU from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "f1b3928e-b5c6-4259-ac2d-6cbb6f88d197",
+      "name": "RAM",
+      "badge": "",
+      "image": "https://images.pexels.com/photos/7594824/pexels-photo-7594824.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "order": 10,
+      "category": "Components",
+      "description": "RAM from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "703bb9b0-c50d-4a3a-a627-d0db31f8d3a6",
+      "name": "Motherboard",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?auto=format&fit=crop&w=800&q=80",
+      "order": 11,
+      "category": "Components",
+      "description": "Motherboard from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "501d5cb8-9501-44ba-9fdd-5d645dd3b3e5",
+      "name": "Keyboards & Mice",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1635987391914-cb84b567e68f?auto=format&fit=crop&w=800&q=80",
+      "order": 12,
+      "category": "Peripherals",
+      "description": "Keyboards and mice from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "2524d6ba-7a03-4064-99c1-fd07862df3c6",
+      "name": "Scanner",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1666101041092-468eb2818c87?auto=format&fit=crop&w=800&q=80",
+      "order": 13,
+      "category": "Printing",
+      "description": "Scanner from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "e02675cd-4586-488b-89b8-8908500e43df",
+      "name": "Headphone",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
+      "order": 14,
+      "category": "Audio & Video",
+      "description": "Headphone from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "48097c45-174a-4fb9-a329-a7084ed24663",
+      "name": "Sound Card",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1618609377864-68609b857e90?auto=format&fit=crop&w=800&q=80",
+      "order": 15,
+      "category": "Audio & Video",
+      "description": "Sound Card from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "85224894-e07e-4948-9d99-975f402c3efc",
+      "name": "Projector",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1535016120720-40c646be5580?auto=format&fit=crop&w=800&q=80",
+      "order": 16,
+      "category": "Audio & Video",
+      "description": "Projector from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "b3d0df54-3c0d-404c-980b-47f231c0f75a",
+      "name": "Monitor",
+      "badge": "",
+      "image": "https://images.pexels.com/photos/326512/pexels-photo-326512.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "order": 17,
+      "category": "Peripherals",
+      "description": "Monitor from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "7e63374d-786e-4394-a625-1f33dd038390",
+      "name": "Digital Camera",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+      "order": 18,
+      "category": "Audio & Video",
+      "description": "Digital Camera from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "3eeb5946-b953-42a6-a495-87d4579074f5",
+      "name": "Software",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?auto=format&fit=crop&w=800&q=80",
+      "order": 19,
+      "category": "Software",
+      "description": "Software from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "7a1655a1-f9d0-465d-8c40-a70408300031",
+      "name": "Tablet PC",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1623126908029-58cb08a2b272?auto=format&fit=crop&w=800&q=80",
+      "order": 2,
+      "category": "Computers",
+      "description": "Tablet PC from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "3dbe79bb-b81a-48f8-883d-24d14f4334a6",
+      "name": "Laptop",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80",
+      "order": 20,
+      "category": "Computers",
+      "description": "Laptop from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "cf0f7ece-11c7-4dbd-8b7e-b0ef9c13eae1",
+      "name": "LED/ LCD",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?auto=format&fit=crop&w=800&q=80",
+      "order": 21,
+      "category": "Audio & Video",
+      "description": "LED/ LCD from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "2bfe0ce8-bacb-4987-9aa9-2bc6cb2ba76f",
+      "name": "Multimedia",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=800&q=80",
+      "order": 22,
+      "category": "Audio & Video",
+      "description": "Multimedia from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "dee271fe-e1ce-48eb-b5ea-bab3ca95f1a4",
+      "name": "UPS/ Inverter",
+      "badge": "",
+      "image": "https://images.pexels.com/photos/38040020/pexels-photo-38040020.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "order": 23,
+      "category": "Power",
+      "description": "UPS/ Inverter from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "0bf8e6f5-b2a4-4e53-ac89-a0ba05144b59",
+      "name": "Web Cam",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1623949556303-b0d17d198863?auto=format&fit=crop&w=800&q=80",
+      "order": 24,
+      "category": "Peripherals",
+      "description": "Web Cam from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "2e6f54e0-8b04-40f8-89a8-6f81496ee544",
+      "name": "TV Tuner Card",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1636230837680-478e71305f22?auto=format&fit=crop&w=800&q=80",
+      "order": 25,
+      "category": "Components",
+      "description": "TV Tuner Card from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "5f47c06f-54de-409f-8d16-fb3d2dbeee29",
+      "name": "Toner Cartridge",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1706895040634-62055892cbbb?auto=format&fit=crop&w=800&q=80",
+      "order": 26,
+      "category": "Printing",
+      "description": "Toner Cartridge from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "801b31bb-5c54-4259-8240-204db819150a",
+      "name": "Accessories",
+      "badge": "",
+      "image": "https://images.pexels.com/photos/7596072/pexels-photo-7596072.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "order": 27,
+      "category": "Peripherals",
+      "description": "Accessories from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "c1437068-3101-4659-8d5f-ce09f713663f",
+      "name": "CPU FAN",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1624701928517-44c8ac49d93c?auto=format&fit=crop&w=800&q=80",
+      "order": 28,
+      "category": "Components",
+      "description": "CPU FAN from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "71d63705-a3a7-4474-b83f-cb63fa322124",
+      "name": "Laptop-Battery",
+      "badge": "",
+      "image": "https://images.pexels.com/photos/7019805/pexels-photo-7019805.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "order": 29,
+      "category": "Laptop Parts",
+      "description": "Laptop-Battery from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "d32b0d04-2021-401a-a8f2-9ccfffc6eeb5",
+      "name": "DVD Writer",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1618034100983-e1d78be0dc80?auto=format&fit=crop&w=800&q=80",
+      "order": 3,
+      "category": "Storage",
+      "description": "DVD Writer from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "ae9e15ed-6af3-4a31-b2e5-1d08c9b3096a",
+      "name": "Desktop",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&fit=crop&w=800&q=80",
+      "order": 31,
+      "category": "Computers",
+      "description": "Desktop from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "e2e8f10f-5475-479d-8d0d-a22007fc9843",
+      "name": "Graphics Card",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&w=800&q=80",
+      "order": 32,
+      "category": "Components",
+      "description": "Graphics Card from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "a7739a39-ff26-491b-9e1a-ef07b3a7479b",
+      "name": "Mobile/iphone",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80",
+      "order": 33,
+      "category": "Mobile",
+      "description": "Mobile/iphone from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "4d6a4231-5e80-40d8-b2b1-6bc33efdc68a",
+      "name": "Printer",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=800&q=80",
+      "order": 34,
+      "category": "Printing",
+      "description": "Printer from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "8bbe1413-ba94-49b1-a3b0-2b59db9bb894",
+      "name": "Data Card",
+      "badge": "",
+      "image": "https://images.pexels.com/photos/29711663/pexels-photo-29711663.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "order": 35,
+      "category": "Networking",
+      "description": "Data Card from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "8ffda7a6-7960-4ad5-ba89-80ff04a17bd5",
+      "name": "UTP Cable",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1683322499436-f4383dd59f5a?auto=format&fit=crop&w=800&q=80",
+      "order": 36,
+      "category": "Networking",
+      "description": "UTP Cable from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "dc241d1d-ce47-49b8-9673-db3a0eaa04b6",
+      "name": "Power Bank",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1557767382-97b28f5488e7?auto=format&fit=crop&w=800&q=80",
+      "order": 37,
+      "category": "Mobile",
+      "description": "Power Bank from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "27e97b0c-430f-4f46-932e-337ba202a073",
+      "name": "Bluetooth Headset",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?auto=format&fit=crop&w=800&q=80",
+      "order": 38,
+      "category": "Audio & Video",
+      "description": "Bluetooth Headset from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "c12c183d-74dd-4ebd-9907-0ba9baf0ce17",
+      "name": "Laptop-Charger",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1731616103600-3fe7ccdc5a59?auto=format&fit=crop&w=800&q=80",
+      "order": 39,
+      "category": "Laptop Parts",
+      "description": "Laptop-Charger from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "1c95559d-479f-4325-9e59-e49bebc21fd1",
+      "name": "Pen Drive",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1587145820098-23e484e69816?auto=format&fit=crop&w=800&q=80",
+      "order": 4,
+      "category": "Storage",
+      "description": "Pen Drive from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "113b8457-dd3b-43a4-9aab-d014ea828a56",
+      "name": "LAN Card",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&q=80",
+      "order": 5,
+      "category": "Networking",
+      "description": "LAN Card from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "81c3ebd2-c43e-4a1f-bcb7-dab5fad4b7ee",
+      "name": "Server",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1695668548342-c0c1ad479aee?auto=format&fit=crop&w=800&q=80",
+      "order": 6,
+      "category": "Computers",
+      "description": "Server from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "e07b4d7b-39e6-4c62-9fc0-e802431eda58",
+      "name": "Cabinet",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80",
+      "order": 7,
+      "category": "Components",
+      "description": "Cabinet from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "1a566409-62e2-4917-a858-9b3bfbac13c7",
+      "name": "Networking",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1680691257251-5fead813b73e?auto=format&fit=crop&w=800&q=80",
+      "order": 8,
+      "category": "Networking",
+      "description": "Networking from leading brands — tell us your requirement for the best price."
+    },
+    {
+      "id": "0066dd53-3d1d-4ff6-8bb7-598ea7b00e4c",
+      "name": "Laptop-Keyboard",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1529236183275-4fdcf2bc987e?auto=format&fit=crop&w=800&q=80",
+      "order": 9,
+      "category": "Laptop Parts",
+      "description": "Laptop-Keyboard from leading brands — tell us your requirement for the best price."
+    }
+  ],
+  "clients": [
+    {
+      "id": "d4791ffc-9305-42b1-b100-cea5f3d9dbd5",
+      "name": "Nigam's Turf",
+      "image": "/api/files/xolnet/uploads/98fbbb5c-8525-4871-ae7a-efc3a6614baa.png",
+      "order": 1
+    }
+  ]
+}

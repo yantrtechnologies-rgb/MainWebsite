@@ -7,7 +7,7 @@ import { useCatalog, imgUrl } from "@/lib/catalog";
 import { ItemFormDialog } from "@/components/admin/ItemFormDialog";
 
 export const CatalogManager = ({ kind, config }) => {
-  const { items, loading, reload } = useCatalog(kind);
+  const { items, loading, reload } = useCatalog(kind, { useSnapshot: false });
   const [editing, setEditing] = useState(null);
   const [open, setOpen] = useState(false);
 

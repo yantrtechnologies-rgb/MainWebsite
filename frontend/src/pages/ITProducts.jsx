@@ -5,6 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Search, Loader2 } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
+import { Link } from "react-router-dom";
 import { useEnquiry } from "@/context/contexts";
 import { useCatalog, imgUrl } from "@/lib/catalog";
 
@@ -76,6 +77,7 @@ export default function ITProducts() {
               <Button data-testid="bulk-quote-cta" onClick={() => openEnquiry("corporate")} className="mt-6 bg-[#84CC16] text-[#0B0F19] hover:bg-white rounded-full h-12 px-8 font-semibold">Request Bulk Quote</Button>
             </div>
           </div>
+          <p className="text-center text-slate-600 mt-10">Choosing a computer? Read our guide to <Link to="/laptops-desktops-sambalpur" className="text-[#2563EB] underline underline-offset-4">laptops and desktops in Sambalpur</Link>.</p>
           <p className="text-center text-xs text-slate-400 mt-6">Request a quote and we'll share the best price for your requirement by phone or email.</p>
         </div>
       </section>

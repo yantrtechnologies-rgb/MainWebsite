@@ -11,6 +11,7 @@ import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
 import { useEnquiry } from "@/context/contexts";
 import { useCatalog, imgUrl } from "@/lib/catalog";
+import { landingPathFor } from "@/data/landingPages";
 
 const PROCESS = [
   { t: "Discovery", d: "We audit your brand, market and goals to find the biggest opportunities." },
@@ -45,6 +46,7 @@ export default function DigitalMarketing() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-12">
             {packages.map((s, i) => {
               const Icon = Icons[s.icon] || Icons.Sparkles;
+              const page = s.title === "Website Design & Development" ? "/website-development" : landingPathFor("service", s.title);
               return (
                 <Reveal key={s.id} delay={0.04 * (i % 6)}>
                   <div data-testid={`package-card-${i}`} className="group h-full rounded-2xl border border-slate-200 bg-[#FAFAFA] overflow-hidden hover:border-[#2563EB]/40 hover:bg-white hover:shadow-lg transition-all flex flex-col">
@@ -54,13 +56,14 @@ export default function DigitalMarketing() {
                         <span className="grid place-items-center w-11 h-11 rounded-xl bg-[#2563EB]/10 text-[#2563EB] group-hover:bg-[#2563EB] group-hover:text-white transition-colors"><Icon className="w-5 h-5" /></span>
                         {s.badge && <span className="text-xs font-semibold text-[#0B0F19] bg-[#84CC16] px-2.5 py-1 rounded-full">{s.badge}</span>}
                       </div>
-                      <h3 className="font-display text-lg font-bold text-slate-900">{s.title}</h3>
+                      <h3 className="font-display text-lg font-bold text-slate-900">{page ? <Link to={page} className="hover:text-[#2563EB]">{s.title}</Link> : s.title}</h3>
                       <p className="text-sm text-slate-600 mt-2 leading-relaxed">{s.description}</p>
                       <ul className="mt-4 space-y-1.5">
                         {(s.features || []).map((f) => (
                           <li key={f} className="flex items-start gap-2 text-sm text-slate-700"><CheckCircle2 className="w-4 h-4 mt-0.5 shrink-0 text-[#84CC16]" /> {f}</li>
                         ))}
                       </ul>
+                      {page && <Link to={page} data-testid={`package-details-${i}`} className="mt-4 text-sm font-semibold text-[#2563EB] hover:underline">More about {s.title}</Link>}
                       <Button data-testid={`package-enquire-${i}`} onClick={() => openEnquiry("marketing", s.title)} className="mt-auto w-full bg-[#0B0F19] hover:bg-[#2563EB] text-white rounded-lg text-sm" style={{ marginTop: "1.5rem" }}>Ask for Quote</Button>
                     </div>
                   </div>

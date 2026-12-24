@@ -22,3 +22,19 @@
 - [Our Work](https://www.xolnet.in/work): client projects, including the Nigam's Turf website
 - [About](https://www.xolnet.in/about): company background
 - [Contact](https://www.xolnet.in/contact): enquiries
+
+## Courses and services in detail
+
+- [SEO Services in Sambalpur](https://www.xolnet.in/seo-services-sambalpur): SEO services in Sambalpur from Xolnet: keyword research, on-page and technical SEO, Google Business Profile and a monthly ranking report.
+- [Social Media Marketing in Sambalpur](https://www.xolnet.in/social-media-marketing-sambalpur): Social media marketing in Sambalpur from Xolnet: content calendar, posts, reels and stories, community management and monthly insights.
+- [Google Ads & Meta Ads in Sambalpur](https://www.xolnet.in/google-ads-meta-ads-sambalpur): Google Ads, Facebook and Instagram ad campaigns in Sambalpur by Xolnet: setup, audience targeting, creative testing and conversion tracking.
+- [Full Stack Development Course in Sambalpur](https://www.xolnet.in/full-stack-development-course-sambalpur): 6-month Full Stack Development course in Sambalpur at XOLNET Academy: HTML, CSS, JavaScript, React, Node.js and MongoDB. Online or classroom.
+- [Python Course in Sambalpur](https://www.xolnet.in/python-course-sambalpur): 3-month Python course in Sambalpur at XOLNET Academy: Python basics, automation, Django web apps and data handling with Pandas. Online or classroom.
+- [Core & Advanced Java Course in Sambalpur](https://www.xolnet.in/java-course-sambalpur): 4-month Core and Advanced Java course in Sambalpur at XOLNET Academy: OOP, collections, JDBC and Spring Boot. Online or classroom batches.
+- [CCNA Networking Course in Sambalpur](https://www.xolnet.in/ccna-course-sambalpur): 3-month CCNA networking course in Sambalpur at XOLNET Academy: TCP/IP, subnetting, routing, switching, Wi-Fi and firewalls with hands-on labs.
+- [Cyber Security Course in Sambalpur](https://www.xolnet.in/cyber-security-course-sambalpur): 3-month cyber security course in Sambalpur at XOLNET Academy: ethical hacking, Kali Linux, SIEM and VAPT in a hands-on lab. Online or classroom.
+- [Artificial Intelligence (AI) Course in Sambalpur](https://www.xolnet.in/ai-course-sambalpur): 4-month AI course in Sambalpur at XOLNET Academy: machine learning, deep learning and generative AI with Python projects. Online or classroom.
+- [Digital Marketing Course in Sambalpur](https://www.xolnet.in/digital-marketing-course-sambalpur): 3-month digital marketing course in Sambalpur at XOLNET Academy: SEO, social media, Google and Meta ads, and analytics. Online or classroom.
+- [SQL & Database Management Course in Sambalpur](https://www.xolnet.in/sql-database-course-sambalpur): 2-month SQL and database management course in Sambalpur at XOLNET Academy: SQL, MySQL, Oracle and MongoDB with practical projects.
+- [ITIL 4 Foundation Training in Sambalpur](https://www.xolnet.in/itil-course-sambalpur): 4-week ITIL 4 Foundation training in Sambalpur at XOLNET Academy: service desk, incident and change management. Online or classroom batches.
+- [Laptops & Desktop Computers in Sambalpur](https://www.xolnet.in/laptops-desktops-sambalpur): Buy laptops, desktops, parts and accessories in Sambalpur from Xolnet. Tell us your use and budget and get a quote for one computer or a bulk order.

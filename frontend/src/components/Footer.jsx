@@ -3,11 +3,14 @@ import { Link } from "react-router-dom";
 import { Mail, MapPin, Phone, Linkedin, Twitter, Instagram, Facebook } from "lucide-react";
 import { COMPANY } from "@/data/siteData";
 import { POLICIES } from "@/data/policies";
+import { LANDING_PAGES } from "@/data/landingPages";
+
+const COURSE_PAGES = LANDING_PAGES.filter((p) => p.type === "course");
 
 const COLS = [
-  { title: "Digital Marketing", to: "/digital-marketing", links: ["SEO", "Social Media", "Performance Ads", "Branding", { label: "Web Development", to: "/website-development" }] },
-  { title: "IT Products", to: "/it-products", links: ["Laptops", "Desktops", "Monitors", "Networking", "Accessories"] },
-  { title: "Training Academy", to: "/it-training", links: ["Full-Stack", "Cloud & DevOps", "Cyber Security", "Data & AI", "Corporate Training"] },
+  { title: "Digital Marketing", to: "/digital-marketing", links: [{ label: "SEO Services", to: "/seo-services-sambalpur" }, { label: "Social Media", to: "/social-media-marketing-sambalpur" }, { label: "Google & Meta Ads", to: "/google-ads-meta-ads-sambalpur" }, "Branding", { label: "Web Development", to: "/website-development" }] },
+  { title: "IT Products", to: "/it-products", links: [{ label: "Laptops & Desktops", to: "/laptops-desktops-sambalpur" }, "Monitors", "Printers", "Networking", "Accessories"] },
+  { title: "Training Academy", to: "/it-training", links: COURSE_PAGES.map((p) => ({ label: p.label, to: p.path })) },
 ];
 
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
@@ -19,7 +22,7 @@ export const Footer = () => {
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-10">
           <div className="lg:col-span-2">
             <Link to="/" data-testid="footer-brand-logo" className="flex items-center gap-2 mb-4">
-              <img src="/xolnet.png" alt="XOLNET Technologies logo" className="w-9 h-9 rounded-lg object-contain" />
+              <img src="/xolnet-logo.png" alt="XOLNET Technologies logo" className="w-9 h-9 rounded-lg object-contain" />
               <span className="font-display font-extrabold text-xl text-white">XOLNET</span>
             </Link>
             <p className="text-sm text-slate-400 max-w-sm leading-relaxed">{COMPANY.tagline}</p>

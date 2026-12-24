@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { POLICIES } from "@/data/policies";
+import { LANDING_PAGES } from "@/data/landingPages";
 
 const SITE = "https://www.xolnet.in";
 const BRAND = "XOLNET Technologies Private Limited";
@@ -9,40 +10,41 @@ const BRAND = "XOLNET Technologies Private Limited";
 // learns "Xolnet" is a real name, not a misspelling.
 const PAGES = {
   "/": {
-    title: "XOLNET Technologies – Digital Marketing, Web Development & IT Training in Sambalpur",
+    title: "Xolnet – Digital Marketing, Websites & IT Training, Sambalpur",
     description: "XOLNET Technologies (Xolnet), Sambalpur, Odisha: digital marketing, website development, IT products and AI & computer training courses.",
   },
   "/digital-marketing": {
-    title: `Digital Marketing Agency in Sambalpur | ${BRAND}`,
+    title: `Digital Marketing Agency in Sambalpur | Xolnet`,
     description: "SEO, social media, performance ads, branding and website development by XOLNET Technologies, Sambalpur, Odisha.",
   },
   "/website-development": {
-    title: `Website Design & Development in Sambalpur | ${BRAND}`,
+    title: `Website Design & Development in Sambalpur | Xolnet`,
     description: "Mobile-friendly business websites, landing pages and redesigns by XOLNET Technologies, Sambalpur — built and set up to be found on Google.",
   },
   "/it-products": {
-    title: `IT Products – Laptops, Desktops & Accessories | ${BRAND}`,
+    title: `Computers & IT Products in Sambalpur | Xolnet`,
     description: "Buy laptops, desktops, monitors, networking and IT accessories from XOLNET Technologies Private Limited, Sambalpur.",
   },
   "/it-training": {
-    title: `IT Training Courses in Sambalpur – XOLNET Academy | ${BRAND}`,
+    title: `IT Training Courses in Sambalpur | Xolnet Academy`,
     description: "IT courses in Sambalpur: Full Stack, Python, Java, CCNA, Cyber Security, AI, databases, ITIL and digital marketing at XOLNET Academy.",
   },
   "/work": {
-    title: `Our Work – Websites & Marketing Projects | ${BRAND}`,
+    title: `Our Work – Websites & Marketing Projects | Xolnet`,
     description: "Client projects by XOLNET Technologies, Sambalpur: websites, branding and digital marketing for businesses across Odisha.",
   },
   "/about": {
-    title: `About Xolnet | ${BRAND}`,
+    title: `About Xolnet | XOLNET Technologies, Sambalpur`,
     description: "Xolnet is XOLNET Technologies Private Limited, a Sambalpur, Odisha company for digital marketing, website development, IT products and IT training.",
   },
   "/contact": {
-    title: `Contact Xolnet, Sambalpur | ${BRAND}`,
+    title: `Contact Xolnet | Phone, Email & Address in Sambalpur`,
     description: "Contact Xolnet (XOLNET Technologies Private Limited): info@xolnet.in, +91 9692791725, Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004.",
   },
 };
 
-for (const p of POLICIES) PAGES[p.path] = { title: `${p.title} | ${BRAND}`, description: p.description };
+for (const p of LANDING_PAGES) PAGES[p.path] = { title: p.title, description: p.description };
+for (const p of POLICIES) PAGES[p.path] = { title: `${p.title} | Xolnet`, description: p.description };
 
 const setMeta = (selector, attr, key, value) => {
   let el = document.head.querySelector(selector);

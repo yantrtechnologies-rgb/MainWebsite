@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Clock, Signal, MonitorPlay, Loader2 } from "lucide-react";
@@ -6,9 +7,11 @@ import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
 import { useEnquiry } from "@/context/contexts";
 import { useCatalog, imgUrl } from "@/lib/catalog";
+import { landingPathFor } from "@/data/landingPages";
 
 export const CourseCard = ({ c, i, testid = "training" }) => {
   const { openEnquiry } = useEnquiry();
+  const page = landingPathFor("course", c.title);
   return (
     <div data-testid={`${testid}-course-${i}`} className="group h-full rounded-2xl border border-slate-200 bg-[#FAFAFA] overflow-hidden hover:shadow-xl hover:border-[#F97316]/40 transition-all flex flex-col">
       <div className="relative h-48 overflow-hidden bg-slate-200">
@@ -16,7 +19,7 @@ export const CourseCard = ({ c, i, testid = "training" }) => {
         {c.badge && <Badge className="absolute top-3 left-3 bg-[#F97316] text-white border-0">{c.badge}</Badge>}
       </div>
       <div className="p-6 flex flex-col flex-1">
-        <h3 className="font-display text-lg font-bold text-slate-900 leading-snug">{c.title}</h3>
+        <h3 className="font-display text-lg font-bold text-slate-900 leading-snug">{page ? <Link to={page} className="hover:text-[#F97316]">{c.title}</Link> : c.title}</h3>
         {c.description && <p className="text-sm text-slate-600 mt-2 line-clamp-3">{c.description}</p>}
         <div className="flex flex-wrap gap-3 mt-3 text-xs text-slate-500 font-mono">
           {c.duration && <span className="flex items-center gap-1"><Clock className="w-3.5 h-3.5" /> {c.duration}</span>}
@@ -28,6 +31,7 @@ export const CourseCard = ({ c, i, testid = "training" }) => {
         </div>
         <div className="mt-auto pt-5">
           <p className="text-sm font-semibold text-[#F97316]">Fees — Ask for Quote</p>
+          {page && <Link to={page} data-testid={`${testid}-details-${i}`} className="mt-2 inline-block text-sm font-semibold text-[#2563EB] hover:underline">{c.title} course details</Link>}
           <Button data-testid={`${testid}-enrol-${i}`} onClick={() => openEnquiry("academy", c.title)} className="mt-3 w-full bg-[#F97316] hover:bg-[#0B0F19] text-white rounded-lg font-semibold">Enrol / Enquire</Button>
         </div>
       </div>

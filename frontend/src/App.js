@@ -16,7 +16,9 @@ import About from "@/pages/About";
 import Contact from "@/pages/Contact";
 import NotFound from "@/pages/NotFound";
 import Policy from "@/pages/Policy";
+import Landing from "@/pages/Landing";
 import { POLICIES } from "@/data/policies";
+import { LANDING_PAGES } from "@/data/landingPages";
 // Admin screens are split into their own bundles so public pages load faster.
 const Login = lazy(() => import("@/pages/Login"));
 const AdminDashboard = lazy(() => import("@/pages/AdminDashboard"));
@@ -40,6 +42,7 @@ function App() {
                 <Route path="/work" element={<Work />} />
                 <Route path="/about" element={<About />} />
                 <Route path="/contact" element={<Contact />} />
+                {LANDING_PAGES.map((p) => <Route key={p.path} path={p.path} element={<Landing path={p.path} />} />)}
                 {POLICIES.map((p) => <Route key={p.path} path={p.path} element={<Policy path={p.path} />} />)}
                 <Route path="*" element={<NotFound />} />
               </Route>

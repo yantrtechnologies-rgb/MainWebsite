@@ -29,22 +29,23 @@ const Hero = () => {
       <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[800px] h-[800px] rounded-full bg-[#2563EB]/20 blur-[140px]" />
       <div className="absolute top-20 right-10 w-72 h-72 rounded-full bg-[#84CC16]/10 blur-[120px]" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <Reveal>
-          <p className="eyebrow text-[#84CC16] mb-5">/// XOLNET Technologies — Sambalpur, Odisha</p>
-        </Reveal>
-        <Reveal delay={0.08}>
-          <h1 className="font-display font-black tracking-tight leading-[0.98] text-4xl sm:text-5xl lg:text-6xl max-w-4xl text-balance">
-            Transforming Brands, Equipping Teams &{" "}
-            <span className="text-[#3B82F6]">Educating</span> Tech Leaders.
+        {/* The headline and intro are not animated: a fade-in delays Largest Contentful Paint. */}
+        <div>
+          <h1>
+            <span className="block eyebrow text-[#84CC16] mb-5">/// XOLNET Technologies — Sambalpur, Odisha</span>
+            <span className="block font-display font-black tracking-tight leading-[0.98] text-4xl sm:text-5xl lg:text-6xl max-w-4xl text-balance">
+              Transforming Brands, Equipping Teams &{" "}
+              <span className="text-[#3B82F6]">Educating</span> Tech Leaders.
+            </span>
           </h1>
-        </Reveal>
-        <Reveal delay={0.16}>
+        </div>
+        <div>
           <p className="mt-6 text-lg text-slate-300 max-w-2xl leading-relaxed">
             XOLNET helps businesses in Sambalpur, Bhubaneswar and across Odisha with digital marketing, website
             development and IT hardware — and trains students and professionals in AI, programming and
             computer skills.
           </p>
-        </Reveal>
+        </div>
         <Reveal delay={0.24}>
           <div className="flex flex-wrap gap-3 mt-8">
             <Button data-testid="hero-primary-cta" onClick={() => openEnquiry("general")} className="bg-[#84CC16] text-[#0B0F19] hover:bg-white font-semibold rounded-full px-7 h-12 text-base">

@@ -6,6 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { POLICIES, POLICY_UPDATED } from "../src/data/policies.js";
+import { LANDING_PAGES, landingPathFor, linkLabel } from "../src/data/landingPages.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const buildDir = path.resolve(here, "../build");
@@ -24,7 +25,7 @@ const PAGES = [
   {
     path: "/",
     file: "index.html",
-    title: "XOLNET Technologies – Digital Marketing, Web Development & IT Training in Sambalpur",
+    title: "Xolnet – Digital Marketing, Websites & IT Training, Sambalpur",
     description: "XOLNET Technologies (Xolnet), Sambalpur, Odisha: digital marketing, website development, IT products and AI & computer training courses.",
     h1: "Transforming Brands, Equipping Teams & Educating Tech Leaders – XOLNET Technologies Private Limited",
     body: `<p>XOLNET Technologies Private Limited (Xolnet) helps businesses in Sambalpur, Bhubaneswar and across Odisha with digital marketing, website development and IT hardware, and trains students and professionals in AI, programming and computer skills.</p>
@@ -34,7 +35,7 @@ const PAGES = [
   },
   {
     path: "/digital-marketing",
-    title: `Digital Marketing Agency in Sambalpur | ${BRAND}`,
+    title: `Digital Marketing Agency in Sambalpur | Xolnet`,
     description: "SEO, social media, performance ads, branding and website development by XOLNET Technologies, Sambalpur, Odisha.",
     h1: "Digital Marketing Agency in Sambalpur – XOLNET Technologies",
     body: `<p>Creative storytelling, performance marketing and data-driven strategy that turns attention into revenue. Xolnet builds digital marketing packages around your goals.</p>
@@ -43,7 +44,7 @@ const PAGES = [
   },
   {
     path: "/website-development",
-    title: `Website Design & Development in Sambalpur | ${BRAND}`,
+    title: `Website Design & Development in Sambalpur | Xolnet`,
     description: "Mobile-friendly business websites, landing pages and redesigns by XOLNET Technologies, Sambalpur — built and set up to be found on Google.",
     h1: "Website Design & Development in Sambalpur – XOLNET Technologies",
     body: `<p>Fast, mobile-friendly websites and landing pages for businesses in Sambalpur and across Odisha — designed, built and set up to be found on Google.</p>
@@ -54,7 +55,7 @@ const PAGES = [
   },
   {
     path: "/it-products",
-    title: `IT Products – Laptops, Desktops & Accessories | ${BRAND}`,
+    title: `Computers & IT Products in Sambalpur | Xolnet`,
     description: "Buy laptops, desktops, monitors, networking and IT accessories from XOLNET Technologies Private Limited, Sambalpur.",
     h1: "IT Products & Accessories in Sambalpur – XOLNET Technologies",
     body: `<p>Computers, laptops, components, networking, printing and accessories — tell us what you need and we will send the best quote.</p>${list(["Laptops", "Desktops and workstations", "Monitors", "Networking", "Storage", "Printers", "Computer accessories"])}
@@ -62,7 +63,7 @@ const PAGES = [
   },
   {
     path: "/it-training",
-    title: `IT Training Courses in Sambalpur – XOLNET Academy | ${BRAND}`,
+    title: `IT Training Courses in Sambalpur | Xolnet Academy`,
     description: "IT courses in Sambalpur: Full Stack, Python, Java, CCNA, Cyber Security, AI, databases, ITIL and digital marketing at XOLNET Academy.",
     h1: "IT & AI Training Courses in Sambalpur – XOLNET Academy",
     body: `<p>Learn today, build tomorrow. Job-ready IT courses with hands-on projects, mentorship from industry experts and flexible online and classroom batches.</p>${list(["Full Stack Development", "Python Programming", "Core & Advanced Java", "Networking (CCNA)", "Cyber Security", "Artificial Intelligence", "Database Management", "ITIL Foundation", "Digital Marketing"])}
@@ -70,7 +71,7 @@ const PAGES = [
   },
   {
     path: "/work",
-    title: `Our Work – Websites & Marketing Projects | ${BRAND}`,
+    title: `Our Work – Websites & Marketing Projects | Xolnet`,
     description: "Client projects by XOLNET Technologies, Sambalpur: websites, branding and digital marketing for businesses across Odisha.",
     h1: "Our Work – Projects by XOLNET Technologies",
     body: `<p>We are documenting our client projects in digital marketing, IT supply and training. Until the case studies are published, we are happy to share references and examples relevant to your business.</p>
@@ -78,7 +79,7 @@ const PAGES = [
   },
   {
     path: "/about",
-    title: `About Xolnet | ${BRAND}`,
+    title: `About Xolnet | XOLNET Technologies, Sambalpur`,
     description: "Xolnet is XOLNET Technologies Private Limited, a Sambalpur, Odisha company for digital marketing, website development, IT products and IT training.",
     h1: `About ${BRAND}`,
     body: `<p>${BRAND} (Xolnet) unites a creative digital agency, an enterprise IT store and a hands-on technology academy into one dependable partner — creativity, hardware and talent under one roof.</p>
@@ -99,7 +100,7 @@ const PAGES = [
   },
   {
     path: "/contact",
-    title: `Contact Xolnet, Sambalpur | ${BRAND}`,
+    title: `Contact Xolnet | Phone, Email & Address in Sambalpur`,
     description: "Contact Xolnet (XOLNET Technologies Private Limited): info@xolnet.in, +91 9692791725, Pragati Vihar, Ainthapali, Sambalpur, Odisha 768004.",
     h1: `Contact ${BRAND}`,
     body: `<p>Pick an enquiry type and tell us what you need — the right specialist will get back to you.</p>
@@ -112,12 +113,32 @@ const PAGES = [
   },
 ];
 
-// Policy pages: the same text the React page shows (src/data/policies.js).
 const text = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+const pageLink = (p) => `<a href="${p.path}">${text(p.label)}</a>`;
+
+// Link the overview pages to their course and service pages.
+const pagesUnder = (parent) => LANDING_PAGES.filter((p) => p.parent.path === parent);
+for (const parent of new Set(LANDING_PAGES.map((p) => p.parent.path))) {
+  const page = PAGES.find((p) => p.path === parent);
+  page.body += `\n<h2>${parent === "/it-training" ? "Course details" : "More details"}</h2>${list(pagesUnder(parent).map(pageLink))}`;
+}
+
+// Course and service pages: the same text the React page shows (src/data/landingPages.js).
+for (const p of LANDING_PAGES) {
+  PAGES.push({
+    path: p.path,
+    title: p.title,
+    description: p.description,
+    h1: text(p.h1),
+    body: `<p><a href="/">Home</a> › <a href="${p.parent.path}">${text(p.parent.label)}</a> › ${text(p.label)}</p><p>${text(p.intro)}</p>${list(p.facts.map(([k, v]) => `${text(k)}: ${text(v)}`))}${p.sections.map((s) => `<h2>${text(s.h)}</h2>${(s.p || []).map((t) => `<p>${text(t)}</p>`).join("")}${s.list ? list(s.list.map(text)) : ""}`).join("")}<h2>Common questions</h2>${p.faqs.map((f) => `<h3>${text(f.q)}</h3><p>${text(f.a)}</p>`).join("")}<p>See also: ${p.related.map((to) => `<a href="${to}">${text(linkLabel(to))}</a>`).join(" · ")}</p>`,
+  });
+}
+
+// Policy pages: the same text the React page shows (src/data/policies.js).
 for (const p of POLICIES) {
   PAGES.push({
     path: p.path,
-    title: `${p.title} | ${BRAND}`,
+    title: `${p.title} | Xolnet`,
     description: p.description,
     h1: `${p.title} – ${BRAND}`,
     body: `<p>Last updated: ${POLICY_UPDATED}</p><p>${text(p.intro)}</p>${p.sections.map((s) => `<h2>${text(s.h)}</h2>${(s.p || []).map((t) => `<p>${text(t)}</p>`).join("")}${s.list ? list(s.list.map(text)) : ""}`).join("")}`,
@@ -180,7 +201,7 @@ const SCHEMA = {
     {
       "@type": "ItemList",
       name: "IT training courses at XOLNET Academy, Sambalpur",
-      itemListElement: COURSES.map(([name, description], i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Course", name, description, provider: { "@id": ACADEMY } } })),
+      itemListElement: COURSES.map(([name, description], i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Course", name, description, url: `${SITE}${landingPathFor("course", name)}`, provider: { "@id": ACADEMY } } })),
     },
     breadcrumb("/it-training", "IT Training"),
   ],
@@ -188,6 +209,25 @@ const SCHEMA = {
   "/about": [webPage("/about", "AboutPage", "About XOLNET Technologies"), breadcrumb("/about", "About")],
   "/contact": [webPage("/contact", "ContactPage", "Contact XOLNET Technologies"), breadcrumb("/contact", "Contact")],
 };
+for (const p of LANDING_PAGES) {
+  SCHEMA[p.path] = [
+    p.type === "course"
+      ? {
+          "@type": "Course", "@id": `${SITE}${p.path}#course`, name: p.h1, description: p.description, url: `${SITE}${p.path}`,
+          educationalLevel: p.level, teaches: p.topics, inLanguage: "en",
+          provider: { "@type": "EducationalOrganization", "@id": ACADEMY, name: "XOLNET Academy", url: `${SITE}/it-training`, address: ADDRESS },
+        }
+      : {
+          "@type": "Service", "@id": `${SITE}${p.path}#service`, name: p.h1, serviceType: p.label, description: p.description,
+          url: `${SITE}${p.path}`, provider: { "@id": `${SITE}/#localbusiness` }, areaServed: AREA,
+        },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [["Home", "/"], [p.parent.label, p.parent.path], [p.label, p.path]]
+        .map(([name, to], i) => ({ "@type": "ListItem", position: i + 1, name, item: `${SITE}${to}` })),
+    },
+  ];
+}
 const schemaTag = (graph) =>
   `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c")}</script>\n    </head>`;
 
@@ -218,6 +258,14 @@ for (const page of PAGES) {
   const file = page.file || `${page.path.slice(1)}.html`;
   fs.writeFileSync(path.join(buildDir, file), html);
   console.log(`prerender-seo: wrote ${file}`);
+}
+
+// The sitemap is a hand-kept file (public/sitemap.xml): stop the build if it and the pages disagree.
+{
+  const inSitemap = [...fs.readFileSync(path.join(buildDir, "sitemap.xml"), "utf8").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]).sort();
+  const written = PAGES.map((p) => `${SITE}${p.path}`).sort();
+  const diff = [...written.filter((u) => !inSitemap.includes(u)), ...inSitemap.filter((u) => !written.includes(u))];
+  if (diff.length) throw new Error(`prerender-seo: sitemap.xml and the pages differ: ${diff.join(", ")}`);
 }
 
 // 404 page for unknown URLs (vercel.json routes only the real pages to the app). It still
